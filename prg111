@@ -1,0 +1,10 @@
+#include<stdio.h>
+#include<string.h>
+int main() {
+        char scr[] = "hello"
+                char dest[20];
+        strcpt (des,scr);
+        printf ("source:%s\n",src);
+        printf("destination: %s\n",dest);
+        return 0;
+}
